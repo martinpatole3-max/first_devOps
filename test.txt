@@ -1,1 +1,2 @@
 Helo, This is first DevOps Practical
+Today is Thursday!!
